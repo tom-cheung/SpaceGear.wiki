@@ -23,7 +23,7 @@ Postgres Database Schema
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | `id`        | integer   | not null, primary key  |
-| `user_id`     | integer   | not null, indexed      |
+| `purchaser_id`     | integer   | not null, indexed      |
 | `product_id`  | integer   | not null, indexed      |
 | `address_id`  | integer   | not null, indexed      |
 | `payment_id`  | integer   | not null               |
@@ -31,7 +31,10 @@ Postgres Database Schema
 | `created_at`  | datetime  | not null               |
 | `updated_at`  | datetime  | not null               |
 
-
+* `purchaser_id` references `user`
+* `product_id` references `products`
+* `address_id` references `addresses`
+* `payment_id` references `payments`
 
 ## `products`
 
