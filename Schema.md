@@ -46,7 +46,8 @@ Postgres Database Schema
 | `size`         | string    | not null               |
 | `price`        | integer   | not null               |
 | `description`  | text      | not null               |
-
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 ## `addresses`
 
@@ -60,6 +61,8 @@ Postgres Database Schema
 | `country`     | string    | not null (when creating orders)|
 | `zipcode`     | string    | not null (when creating orders)|
 | `state`       | string    | not null (when creating orders)|
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
 * `addresser_id` references `users`
 * index on `addresser_id`
@@ -75,3 +78,5 @@ Postgres Database Schema
 | `card_owner`    | string    | not null                       |
 | `expiration`    | datetime  | not null                       |
 | `security code` | integer   | not null                       |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
