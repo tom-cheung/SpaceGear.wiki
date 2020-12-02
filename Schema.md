@@ -54,7 +54,7 @@ Postgres Database Schema
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `address`     | string    |                                |
+| `address`     | string    | not null                               |
 | `city`        | string    |                                |
 | `phone`       | string    |                                |
 | `country`     | string    |                                |
