@@ -1,4 +1,4 @@
-Welcome to the SpaceGear wiki!
+Welcome to the SpaceGear wiki! 🚀
 
 # SpaceGear Design Documents
 
