@@ -19,7 +19,16 @@ Postgres Database Schema
 
 ## `orders`
 
-
+| column name | data type | details                |
+|-------------|-----------|------------------------|
+| id          | integer   | not null, primary key  |
+| user_id     | integer   | not null, indexed      |
+| product_id  | integer   | not null, indexed      |
+| address_id  | integer   | not null, indexed      |
+| payment_id  | integer   | not null               |
+| total       | integer   | not null               |
+| created_at  | datetime  | not null               |
+| updated_at  | datetime  | not null               |
 
 
 
