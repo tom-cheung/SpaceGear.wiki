@@ -14,6 +14,7 @@ Postgres Database Schema
 | `updated_at`      | datetime  | not null                  |
 
 * index on `first_name`
+* index on `last name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
