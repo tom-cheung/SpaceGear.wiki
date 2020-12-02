@@ -17,7 +17,7 @@ SpaceGear is a clone of the SpaceX store. It is an ecommerce site that sells Spa
 * Users can edit the quantity of items in their shopping cart
 * The shopping cart provides the total price of all items in the shopping cart
 
-### 5. Create, Read, Update and Delete Orders (2 days) 
+### 5. Create, Retrieve, Update and Delete Orders (2 days) 
 * Users are prompted to enter address and billing information in order to create an order 
 * Users can retrieve and view prior orders 
 * Users can update order information 
