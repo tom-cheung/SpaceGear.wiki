@@ -23,8 +23,8 @@ Postgres Database Schema
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | `id`        | integer   | not null, primary key  |
-| `purchaser_id`| integer   | not null, array:true, indexed|
-| `product_id`  | integer   | not null, indexed      |
+| `purchaser_id`| integer   | not null, indexed    |
+| `product_id`  | integer   | not null, array: true, indexed      |
 | `address_id`  | integer   | not null, indexed      |
 | `payment_id`  | integer   | not null               |
 | `total`       | integer   | not null               |
@@ -35,6 +35,7 @@ Postgres Database Schema
 * `product_id` references `products`
 * `address_id` references `addresses`
 * `payment_id` references `payments`
+* array: true for `product_id` to hold multiple `product_id's`
 
 ## `products`
 
