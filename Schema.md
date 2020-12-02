@@ -53,13 +53,16 @@ Postgres Database Schema
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
-| `user_id`     | integer   | not null, indexed, foreign key |
-| `address`     | string    | not null                               |
-| `city`        | string    |                                |
-| `phone`       | string    |                                |
-| `country`     | string    |                                |
-| `zipcode`     | string    |                                |
-| `state`       | string    |                                |
+| `addresser_id`| integer   | not null, indexed, foreign key |
+| `address`     | string    | not null (when creating orders)|
+| `city`        | string    | not null (when creating orders)|
+| `phone`       | string    | not null (when creating orders)|
+| `country`     | string    | not null (when creating orders)|
+| `zipcode`     | string    | not null (when creating orders)|
+| `state`       | string    | not null (when creating orders)|
+
+* `addresser_id` references `users`
+* index on `addresser_id`
 
 ## `payments`
 
