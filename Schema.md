@@ -42,3 +42,17 @@ Postgres Database Schema
 | size         | string    | not null               |
 | price        | integer   | not null               |
 | description  | text      | not null               |
+
+
+## `address`
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| address     | string    |                                |
+| city        | string    |                                |
+| phone       | string    |                                |
+| country     | string    |                                |
+| zipcode     | string    |                                |
+| state       | string    |                                |
