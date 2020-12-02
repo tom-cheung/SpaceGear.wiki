@@ -13,11 +13,11 @@
         },
         22: {
             product_name: 'Pilots Jacket',
-            price: 75
+            price: 75.00
         }
         82: {
             product_name: 'Spaceship',
-            price: 15000000
+            price: 15000000.99
         }
     }
     addresses: {
