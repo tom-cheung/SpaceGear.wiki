@@ -65,9 +65,9 @@ Postgres Database Schema
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| `user_id`       | integer   | not null, indexed, foreign key |
+| `payee_id`       | integer   | not null, indexed, foreign key |
 | `order_id`      | integer   | not null, indexed, foreign key |
-| `address_id`    | interger  | not null, indexed, foreign key |
+| `billing_address_id`    | interger  | not null, indexed, foreign key |
 | `card_number`   | integer   | not null, indexed, unique      |
 | `card_owner`    | string    | not null                       |
 | `expiration`    | datetime  | not null                       |
