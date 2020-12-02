@@ -5,8 +5,8 @@ Postgres Database Schema
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
-| `first_name`      | string    | not null, indexed         |
-| `last_name`       | string    | not null, indexed         |
+| `first_name`      | string    | not null (when creating orders), indexed         |
+| `last_name`       | string    | not null (when creating orders), indexed         |
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
