@@ -25,4 +25,11 @@ Postgres Database Schema
 
 ## `products`
 
-
+| column name  | data type | details                |
+|--------------|-----------|------------------------|
+| id           | integer   | not null, primary key  |
+| product_name | string    | not null, indexed      |
+| color        | string    | not null               |
+| size         | string    | not null               |
+| price        | integer   | not null               |
+| description  | text      | not null               |
