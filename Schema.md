@@ -89,3 +89,5 @@ Postgres Database Schema
 * `order_id` references `orders`
 * `billing_address_id` references `addresses`
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
+
+// `shopping_carts` table TBD
