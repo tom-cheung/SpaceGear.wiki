@@ -91,3 +91,4 @@ Postgres Database Schema
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
 
 ## `shopping_carts` table TBD
+// store shopping cart in session while users are not logged in, write to DB when users are logged in. 
