@@ -80,10 +80,11 @@ Postgres Database Schema
 | `card_number`   | integer   | not null, indexed, unique      |
 | `card_owner`    | string    | not null                       |
 | `expiration`    | datetime  | not null                       |
-| `security code` | integer   | not null                       |
+| `security_code` | integer   | not null                       |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
 * `payee_id` references `users`
 * `order_id` references `orders`
 * `billing_address_id` references `addresses`
+* encrypt `card_number`, `card_owner`, `expiration`, `security_code`
