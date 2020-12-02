@@ -23,7 +23,7 @@ Postgres Database Schema
 | column name | data type | details                |
 |-------------|-----------|------------------------|
 | `id`        | integer   | not null, primary key  |
-| `purchaser_id`     | integer   | not null, indexed      |
+| `purchaser_id`| integer   | not null, array:true, indexed|
 | `product_id`  | integer   | not null, indexed      |
 | `address_id`  | integer   | not null, indexed      |
 | `payment_id`  | integer   | not null               |
@@ -31,23 +31,26 @@ Postgres Database Schema
 | `created_at`  | datetime  | not null               |
 | `updated_at`  | datetime  | not null               |
 
-* `purchaser_id` references `user`
+* `purchaser_id` references `users`
 * `product_id` references `products`
 * `address_id` references `addresses`
 * `payment_id` references `payments`
 
 ## `products`
 
-| column name  | data type | details                |
-|--------------|-----------|------------------------|
+| column name  | data type | details                  |
+|--------------|-----------|------------------------  |
 | `id`           | integer   | not null, primary key  |
 | `product_name` | string    | not null, indexed      |
 | `color`        | string    | not null               |
 | `size`         | string    | not null               |
-| `price`        | integer   | not null               |
+| `price`        | integer   | not null, index        |
 | `description`  | text      | not null               |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `created_at`   | datetime  | not null               |
+| `updated_at`   | datetime  | not null               |
+
+* index on `product_name`
+* index on `price`
 
 ## `addresses`
 
@@ -61,8 +64,8 @@ Postgres Database Schema
 | `country`     | string    | not null (when creating orders)|
 | `zipcode`     | string    | not null (when creating orders)|
 | `state`       | string    | not null (when creating orders)|
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 * `addresser_id` references `users`
 * index on `addresser_id`
@@ -73,10 +76,14 @@ Postgres Database Schema
 |---------------|-----------|--------------------------------|
 | `payee_id`       | integer   | not null, indexed, foreign key |
 | `order_id`      | integer   | not null, indexed, foreign key |
-| `billing_address_id`    | interger  | not null, indexed, foreign key |
+| `billing_address_id`    | integer  | not null, indexed, foreign key |
 | `card_number`   | integer   | not null, indexed, unique      |
 | `card_owner`    | string    | not null                       |
 | `expiration`    | datetime  | not null                       |
 | `security code` | integer   | not null                       |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
+* `payee_id` references `users`
+* `order_id` references `orders`
+* `billing_address_id` references `addresses`
