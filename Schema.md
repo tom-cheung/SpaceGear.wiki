@@ -36,35 +36,35 @@ Postgres Database Schema
 
 | column name  | data type | details                |
 |--------------|-----------|------------------------|
-| id           | integer   | not null, primary key  |
-| product_name | string    | not null, indexed      |
-| color        | string    | not null               |
-| size         | string    | not null               |
-| price        | integer   | not null               |
-| description  | text      | not null               |
+| `id`           | integer   | not null, primary key  |
+| `product_name` | string    | not null, indexed      |
+| `color`        | string    | not null               |
+| `size`         | string    | not null               |
+| `price`        | integer   | not null               |
+| `description`  | text      | not null               |
 
 
 ## `addresses`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| address     | string    |                                |
-| city        | string    |                                |
-| phone       | string    |                                |
-| country     | string    |                                |
-| zipcode     | string    |                                |
-| state       | string    |                                |
+| `id`          | integer   | not null, primary key          |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `address`     | string    |                                |
+| `city`        | string    |                                |
+| `phone`       | string    |                                |
+| `country`     | string    |                                |
+| `zipcode`     | string    |                                |
+| `state`       | string    |                                |
 
-## payments
+## `payments`
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
-| user_id       | integer   | not null, indexed, foreign key |
-| order_id      | integer   | not null, indexed, foreign key |
-| address_id    | interger  | not null, indexed, foreign key |
-| card_number   | integer   | not null, indexed, unique      |
-| card_owner    | string    | not null                       |
-| expiration    | datetime  | not null                       |
-| security code | integer   | not null                       |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `order_id`      | integer   | not null, indexed, foreign key |
+| `address_id`    | interger  | not null, indexed, foreign key |
+| `card_number`   | integer   | not null, indexed, unique      |
+| `card_owner`    | string    | not null                       |
+| `expiration`    | datetime  | not null                       |
+| `security code` | integer   | not null                       |
