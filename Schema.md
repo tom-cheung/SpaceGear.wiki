@@ -21,14 +21,14 @@ Postgres Database Schema
 
 | column name | data type | details                |
 |-------------|-----------|------------------------|
-| id          | integer   | not null, primary key  |
-| user_id     | integer   | not null, indexed      |
-| product_id  | integer   | not null, indexed      |
-| address_id  | integer   | not null, indexed      |
-| payment_id  | integer   | not null               |
-| total       | integer   | not null               |
-| created_at  | datetime  | not null               |
-| updated_at  | datetime  | not null               |
+| `id`        | integer   | not null, primary key  |
+| `user_id`     | integer   | not null, indexed      |
+| `product_id`  | integer   | not null, indexed      |
+| `address_id`  | integer   | not null, indexed      |
+| `payment_id`  | integer   | not null               |
+| `total`       | integer   | not null               |
+| `created_at`  | datetime  | not null               |
+| `updated_at`  | datetime  | not null               |
 
 
 
@@ -44,7 +44,7 @@ Postgres Database Schema
 | description  | text      | not null               |
 
 
-## `address`
+## `addresses`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -56,3 +56,15 @@ Postgres Database Schema
 | country     | string    |                                |
 | zipcode     | string    |                                |
 | state       | string    |                                |
+
+## payments
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| user_id       | integer   | not null, indexed, foreign key |
+| order_id      | integer   | not null, indexed, foreign key |
+| address_id    | interger  | not null, indexed, foreign key |
+| card_number   | integer   | not null, indexed, unique      |
+| card_owner    | string    | not null                       |
+| expiration    | datetime  | not null                       |
+| security code | integer   | not null                       |
