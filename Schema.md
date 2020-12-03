@@ -83,7 +83,6 @@ Postgres Database Schema
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `payee_id`       | integer   | not null, indexed, foreign key |
-| `order_id`      | integer   | not null, indexed, foreign key |
 | `billing_address_id`    | integer  | not null, indexed, foreign key |
 | `card_number`   | integer   | not null, indexed, unique      |
 | `card_owner`    | string    | not null                       |
@@ -93,7 +92,6 @@ Postgres Database Schema
 | `updated_at`      | datetime  | not null                  |
 
 * `payee_id` references `users`
-* `order_id` references `orders`
 * `billing_address_id` references `addresses`
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
 
