@@ -82,6 +82,7 @@ Postgres Database Schema
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
 | `payee_id`       | integer   | not null, indexed, foreign key |
 | `billing_address_id`    | integer  | not null, indexed, foreign key |
 | `card_number`   | integer   | not null, indexed, unique      |
@@ -96,4 +97,16 @@ Postgres Database Schema
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
 
 ## `shopping_carts` table TBD
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `shopper_id`  | integer   | not null, foreign key          |
+| `product_id`  | integer   | not null, foreign key          |
+| `quantity`    | integer   | not null, foreign key          |
+| `total`       | integer   | not null, foreign key          |
+
+* `shopper_id` references `users`
+* `product_id` references `products`
+
 // store shopping cart in session while users are not logged in, write to DB when users are logged in. 
