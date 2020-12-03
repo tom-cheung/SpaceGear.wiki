@@ -8,15 +8,15 @@
     }
     products: {
         55: {
-            product_name: 'Sparkly the Apotosaurus',
+            productName: 'Sparkly the Apotosaurus',
             price: 199.99,
         },
         22: {
-            product_name: 'Pilots Jacket',
+            productName: 'Pilots Jacket',
             price: 75.00
         }
         82: {
-            product_name: 'Spaceship',
+            productName: 'Spaceship',
             price: 15000000.99
         }
     }
@@ -31,10 +31,10 @@
         }
     }
     payments: {
-        card_number: 14752849187,
-        card_owner: 'Gordon Johnson',
+        cardNumber: 14752849187,
+        cardOwner: 'Gordon Johnson',
         expiration: 07/23,
-        security_code: 265
+        securityCode: 265
     }
 }
 ```
