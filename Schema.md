@@ -96,15 +96,15 @@ Postgres Database Schema
 * `billing_address_id` references `addresses`
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
 
-## `shopping_carts` table TBD
+## `shopping_carts` 
 
 | column name   | data type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
 | `shopper_id`  | integer   | not null, foreign key          |
 | `product_id`  | integer   | not null, foreign key          |
-| `quantity`    | integer   | not null, foreign key          |
-| `total`       | integer   | not null, foreign key          |
+| `quantity`    | integer   | not null                       |
+| `total`       | integer   | not null                       |
 
 * `shopper_id` references `users`
 * `product_id` references `products`
