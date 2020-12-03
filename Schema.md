@@ -42,16 +42,23 @@ Postgres Database Schema
 | column name  | data type | details                  |
 |--------------|-----------|------------------------  |
 | `id`           | integer   | not null, primary key  |
-| `product_name` | string    | not null, indexed      |
-| `color`        | string    | not null               |
-| `size`         | string    | not null               |
-| `price`        | integer   | not null, index        |
+| `product_name` | string    | not null               |
+| `category`     | string    | not null, indexed      |
+| `type`         | string    | not null, indexed      |
+| `color`        | string    | not null, indexed      |
+| `size`         | string    | not null, indexed      |
+| `price`        | integer   | not null, indexed      |
 | `description`  | text      | not null               |
 | `created_at`   | datetime  | not null               |
 | `updated_at`   | datetime  | not null               |
 
-* index on `product_name`
+* index on `category`
+* index on `type`
+* index on `color`
+* index on `size`
 * index on `price`
+* [:product_name, :category, :type, :color, :size] unique true 
+* uniqueness: {scope: :product_name, :category, :type, :color, :size}
 
 ## `addresses`
 
