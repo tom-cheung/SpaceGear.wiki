@@ -50,6 +50,17 @@ Postgres Database Schema
 
 * index on `category_name`
 
+## `types`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `type_name`  | string    | not null, indexed     |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+* index on `type_name`
+
 ## `shopping_carts` 
 
 | column name   | data type | details                        |
