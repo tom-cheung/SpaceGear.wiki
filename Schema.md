@@ -82,7 +82,6 @@ Postgres Database Schema
 |----------------------|-----------|-----------------------|
 | `id`                 | integer   | not null, primary key |
 | `purchaser_id`       | integer   | not null, foreign key |
-| `ordered_product_id` | integer   | not null, foreign key |
 | `address_id`         | integer   | not null, foreign key |
 | `payment_id`         | integer   | not null, foreign key |
 | `total`              | integer   | not null              |
@@ -93,6 +92,19 @@ Postgres Database Schema
 * `ordered_product_id` references `ordered_products`
 * `address_id` references `addresses`
 * `payment_id` references `payments`
+
+## `ordered_products`
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `order_id`   | string    | not null, foreign key |
+| `product_id` | datetime  | not null, foreign key |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
+* `order_id` references `orders`
+* `product_id` references `products`
 
 ## `addresses`
 
