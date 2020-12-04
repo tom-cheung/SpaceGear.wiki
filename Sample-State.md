@@ -53,10 +53,6 @@
                 currentUser: 4
             }
     }
-    ui: {
-        modalOpen: true
-    }
-
     errors: {
             userErrors: ["password cannot be less than 6 characters"],
             sessionErrors: ["email/username not found "], 
