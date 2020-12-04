@@ -6,7 +6,7 @@
 # API Endpoints 
 
 ## `users`
-* `GET /api/users` - returns the user information in the users show page and checkout page 
+* `GET /api/users/:id` - returns the user information in the users show page and checkout page 
 * `POST /api/users` - submits user information for sign up
 * `PATCH /api/users` - updates the users information 
 
