@@ -10,17 +10,23 @@
 * `POST /api/users` - submits user information for sign up
 * `PATCH /api/users` - updates the users information 
 
+## `products`
+* `GET /api/products` - returns all products
+* `GET /api/products/:id` - returns a specific product 
+
+## `categories`
+* `GET /api/categories` - returns all categories
+
+## `types`
+* `GET /api/types` - returns all types 
+
 ## `orders`
-* `GET /api/orders/:purchaser_id` - returns all orders for an individual purchaser 
 * `POST /api/orders` - creates an order 
 * `GET /api/orders/:id` - returns a specific order 
 * `PATCH /api/orders/:id` - updates a specific order
 * `DELETE /api/orders/:id` - deletes a specific order 
 
-## `products`
-* `GET /api/products/:category` - returns all products in that category 
-* `GET /api/products/:category/:type` - returns a type of product from a specified category  
-* `GET /api/products/:id` - returns a specific product 
+
 
 ## `addresses`
 * `PATCH /api/addresses/:id` - updates a specific address
