@@ -35,15 +35,6 @@
                     phone: '2048459176'
                 }
             }
-            payments: {
-                31: {
-                    id: 31, 
-                    cardNumber: 14752849187,
-                    cardOwner: 'Gordon Johnson',
-                    expiration: 07/23,
-                    securityCode: 265
-                }
-            }
             orders: {
                 1098: {
                     id: 1098, 
