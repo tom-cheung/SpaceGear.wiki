@@ -33,13 +33,22 @@ Postgres Database Schema
 | `created_at`   | datetime  | not null               |
 | `updated_at`   | datetime  | not null               |
 
-* index on `category`
-* index on `type`
 * index on `color`
 * index on `size`
 * index on `price`
 * [:product_name, :category, :type, :color, :size] unique true 
 * uniqueness: {scope: :product_name, :category, :type, :color, :size}
+
+## `categories`
+
+| column name     | data type | details               |
+|-----------------|-----------|-----------------------|
+| `id`            | integer   | not null, primary key |
+| `category_name` | string    | not null, indexed     |
+| `created_at`    | datetime  | not null              |
+| `updated_at`    | datetime  | not null              |
+
+* index on `category_name`
 
 ## `shopping_carts` 
 
