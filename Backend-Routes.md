@@ -23,7 +23,6 @@
 * `GET /api/products/:id` - returns a specific product 
 
 ## `addresses`
-* `GET /api/addresses/:addresser_id` - returns the addresses belonging to a specific user
 * `PATCH /api/addresses/:id` - updates a specific address
 * `POST /api/addresses` - creates a new address entry 
 * `DELETE /api/addresses/:id` - deletes a specific address 
