@@ -18,33 +18,14 @@ Postgres Database Schema
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## `orders`
-
-| column name | data type | details                |
-|-------------|-----------|------------------------|
-| `id`        | integer   | not null, primary key  |
-| `purchaser_id`| integer   | not null, indexed    |
-| `product_id`  | integer   | not null, array: true, indexed      |
-| `address_id`  | integer   | not null, indexed      |
-| `payment_id`  | integer   | not null               |
-| `total`       | integer   | not null               |
-| `created_at`  | datetime  | not null               |
-| `updated_at`  | datetime  | not null               |
-
-* `purchaser_id` references `users`
-* `product_id` references `products`
-* `address_id` references `addresses`
-* `payment_id` references `payments`
-* array: true for `product_id` to hold multiple `product_id's`
-
 ## `products`
 
-| column name  | data type | details                  |
-|--------------|-----------|------------------------  |
+| column name    | data type | details                |
+|----------------|-----------|------------------------|
 | `id`           | integer   | not null, primary key  |
 | `product_name` | string    | not null               |
-| `category`     | string    | not null, indexed      |
-| `type`         | string    | not null, indexed      |
+| `category_id`  | integer   | not null, foreign key  |
+| `type_id`      | integer   | not null, foreign key  |
 | `color`        | string    | not null, indexed      |
 | `size`         | string    | not null, indexed      |
 | `price`        | integer   | not null, indexed      |
@@ -59,6 +40,39 @@ Postgres Database Schema
 * index on `price`
 * [:product_name, :category, :type, :color, :size] unique true 
 * uniqueness: {scope: :product_name, :category, :type, :color, :size}
+
+## `shopping_carts` 
+
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `shopper_id`  | integer   | not null, foreign key          |
+| `product_id`  | integer   | not null, foreign key          |
+| `quantity`    | integer   | not null                       |
+| `total`       | integer   | not null                       |
+
+* `shopper_id` references `users`
+* `product_id` references `products`
+
+// store shopping cart in session while users are not logged in, write to DB when users are logged in. 
+
+## `orders`
+
+| column name          | data type | details               |
+|----------------------|-----------|-----------------------|
+| `id`                 | integer   | not null, primary key |
+| `purchaser_id`       | integer   | not null, foreign key |
+| `ordered_product_id` | integer   | not null, foreign key |
+| `address_id`         | integer   | not null, foreign key |
+| `payment_id`         | integer   | not null, foreign key |
+| `total`              | integer   | not null              |
+| `created_at`         | datetime  | not null, foreign key |
+| `updated_at`         | datetime  | not null, foreign key |
+
+* `purchaser_id` references `users`
+* `ordered_product_id` references `ordered_products`
+* `address_id` references `addresses`
+* `payment_id` references `payments`
 
 ## `addresses`
 
@@ -95,18 +109,3 @@ Postgres Database Schema
 * `payee_id` references `users`
 * `billing_address_id` references `addresses`
 * encrypt `card_number`, `card_owner`, `expiration`, `security_code`
-
-## `shopping_carts` 
-
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `shopper_id`  | integer   | not null, foreign key          |
-| `product_id`  | integer   | not null, foreign key          |
-| `quantity`    | integer   | not null                       |
-| `total`       | integer   | not null                       |
-
-* `shopper_id` references `users`
-* `product_id` references `products`
-
-// store shopping cart in session while users are not logged in, write to DB when users are logged in. 
