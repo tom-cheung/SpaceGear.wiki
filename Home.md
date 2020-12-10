@@ -2,7 +2,7 @@ Welcome to the SpaceGear wiki!
 
 # SpaceGear Design Documents
 
-[Live page coming soon!](https://github.com/tom-cheung/SpaceGear/wiki)
+[Live page coming soon!](https://spacegear.herokuapp.com/#/)
 
 * [MVP List](https://github.com/tom-cheung/SpaceGear/wiki/MVP-List)
 * [Schema](https://github.com/tom-cheung/SpaceGear/wiki/Schema)
