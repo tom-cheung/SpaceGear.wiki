@@ -26,8 +26,8 @@ Postgres Database Schema
 | `product_name` | string    | not null               |
 | `category_id`  | integer   | not null, foreign key  |
 | `type_id`      | integer   | not null, foreign key  |
-| `color`        | string    | not null, indexed      |
-| `size`         | string    | not null, indexed      |
+| `color`        | string    | indexed                |
+| `size`         | string    | indexed                |
 | `price`        | integer   | not null, indexed      |
 | `description`  | text      | not null               |
 | `created_at`   | datetime  | not null               |
