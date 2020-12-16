@@ -100,6 +100,7 @@ Postgres Database Schema
 | `id`         | integer   | not null, primary key |
 | `order_id`   | string    | not null, foreign key |
 | `product_id` | datetime  | not null, foreign key |
+| `quantity`   | datetime  | not null, foreign key |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
