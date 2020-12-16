@@ -98,9 +98,9 @@ Postgres Database Schema
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
-| `order_id`   | string    | not null, foreign key |
-| `product_id` | datetime  | not null, foreign key |
-| `quantity`   | datetime  | not null, foreign key |
+| `order_id`   | integer   | not null, foreign key |
+| `product_id` | integer   | not null, foreign key |
+| `quantity`   | integer   | not null, foreign key |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
